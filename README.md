@@ -1,2 +1,2 @@
 # PDP-USPN-Seule
-Work done at PC USPN
+Work done at Principes de programation at USPN
